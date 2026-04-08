@@ -6,7 +6,7 @@ export default function Nav() {
       </a>
       <div className="flex items-center gap-4">
         <a
-          href="https://instagram.com/notaveryhubert"
+          href="https://www.instagram.com/notaveryhubert/"
           target="_blank"
           rel="noopener noreferrer"
           aria-label="Instagram"
@@ -19,7 +19,7 @@ export default function Nav() {
           </svg>
         </a>
         <a
-          href="https://tiktok.com/@notaveryhubert"
+          href="https://www.tiktok.com/@notaveryhubert"
           target="_blank"
           rel="noopener noreferrer"
           aria-label="TikTok"

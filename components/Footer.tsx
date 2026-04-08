@@ -16,7 +16,7 @@ export default function Footer() {
           </a>
           <div className="flex gap-4 mt-4">
             <a
-              href="https://instagram.com/notaveryhubert"
+              href="https://www.instagram.com/notaveryhubert/"
               target="_blank"
               rel="noopener noreferrer"
               className="text-sm text-gray-500 hover:text-gray-900 dark:text-gray-400 dark:hover:text-white transition-colors flex items-center gap-1"
@@ -29,7 +29,7 @@ export default function Footer() {
               @notaveryhubert
             </a>
             <a
-              href="https://tiktok.com/@notaveryhubert"
+              href="https://www.tiktok.com/@notaveryhubert"
               target="_blank"
               rel="noopener noreferrer"
               className="text-sm text-gray-500 hover:text-gray-900 dark:text-gray-400 dark:hover:text-white transition-colors flex items-center gap-1"
