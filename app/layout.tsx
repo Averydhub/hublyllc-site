@@ -3,24 +3,24 @@ import "./globals.css";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://hublyllc.com"),
-  title: "Hubly LLC — Creator, Builder, Founder",
+  title: "Avery Hubert: Creator, Builder, Founder",
   description:
-    "Hubly LLC is Avery Hubert's creative and software entity — home to brand partnerships, digital content, and apps built from the ground up.",
-  keywords: ["Hubly LLC", "Avery Hubert", "Converso", "influencer", "software", "apps"],
+    "Avery Hubert is a creator, builder, and founder. Brand partnerships, content, and apps through Hubly LLC.",
+  keywords: ["Avery Hubert", "Hubly LLC", "Converso", "influencer", "software", "apps"],
   authors: [{ name: "Avery Hubert" }],
   openGraph: {
     type: "website",
     url: "https://hublyllc.com",
-    title: "Hubly LLC — Creator, Builder, Founder",
+    title: "Avery Hubert: Creator, Builder, Founder",
     description:
-      "Hubly LLC is Avery Hubert's creative and software entity — home to brand partnerships, digital content, and apps built from the ground up.",
-    siteName: "Hubly LLC",
+      "Avery Hubert is a creator, builder, and founder. Brand partnerships, content, and apps through Hubly LLC.",
+    siteName: "Avery Hubert",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Hubly LLC — Creator, Builder, Founder",
+    title: "Avery Hubert: Creator, Builder, Founder",
     description:
-      "Hubly LLC is Avery Hubert's creative and software entity — home to brand partnerships, digital content, and apps built from the ground up.",
+      "Avery Hubert is a creator, builder, and founder. Brand partnerships, content, and apps through Hubly LLC.",
   },
   robots: {
     index: true,
@@ -59,6 +59,7 @@ export default function RootLayout({
   return (
     <html lang="en">
       <head>
+        <link rel="preconnect" href="https://api.fontshare.com" />
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationSchema) }}
