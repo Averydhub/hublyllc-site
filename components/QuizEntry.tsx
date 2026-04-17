@@ -3,13 +3,14 @@ export default function QuizEntry() {
     <section className="py-20 px-6">
       <div className="max-w-2xl mx-auto">
         <div className="border border-[#E8FF8D]/20 rounded-[28px] p-10 sm:p-14 text-center bg-white/[0.03]">
+          <p className="text-xs font-semibold tracking-widest text-[#E8FF8D]/60 uppercase mb-5">
+            2-Minute Clarity Quiz
+          </p>
           <h2 className="font-display text-4xl sm:text-5xl font-semibold text-white mb-6 leading-tight">
-            Find out what is actually keeping you stuck
+            What is actually keeping you stuck?
           </h2>
-
           <p className="text-white/60 text-lg leading-relaxed mb-10">
-            This takes less than two minutes and will show you exactly what pattern you are
-            dealing with and what to do next.
+            This quiz will show you exactly what pattern you are dealing with and what to do next.
           </p>
           <a
             href="/quiz"
