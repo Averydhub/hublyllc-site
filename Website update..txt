@@ -1,0 +1,243 @@
+WEBSITE REBUILD SPEC
+Avery Hubert Personal Brand Conversion Site
+CORE STRATEGY SHIFT
+
+This site is no longer a general portfolio.
+
+This is a high converting personal brand funnel hub that:
+
+• Builds authority immediately
+• Speaks directly to emotional pain points
+• Bridges content to quiz to product
+• Positions Avery as the expert
+• Softly funnels into quiz, free resources, and paid course
+• Supports app without making it the main focus
+
+WHAT TO REMOVE
+
+Remove anything that feels corporate, vague, or not directly tied to the audience’s problem.
+
+Delete or heavily reduce:
+
+• Any mention of Hubly LLC in the main sections
+• “Brand deals and sponsorships” section
+• “Software development” positioning as a primary identity
+• Generic creator language like “I create content and build apps”
+• Anything that sounds like a resume
+
+Keep the site focused on:
+
+• Relationships
+• Manipulation awareness
+• Emotional clarity
+• Healing
+• Decision making
+
+NEW HOMEPAGE STRUCTURE
+SECTION 1 HERO
+
+Goal: Immediate emotional hook and authority
+
+Replace current hero with:
+
+Headline options
+
+Option 1
+Understand their behavior before it destroys your peace
+
+Option 2
+If they confuse you, there is a reason
+
+Option 3
+Stop guessing what they mean and start seeing the pattern
+
+Subheadline
+
+I break down manipulation, mixed signals, and toxic patterns so you can stop overthinking and start seeing things clearly
+
+Authority line
+
+Trusted by 100,000+ people learning how to spot red flags and protect their peace
+
+Buttons
+
+Primary
+Take the quiz
+
+Secondary
+Explore resources
+
+Optional small text under buttons
+Or scan your conversations with my app
+
+SECTION 2 PROBLEM IDENTIFICATION
+
+Goal: Make the user feel seen
+
+Title
+If this feels familiar, you are in the right place
+
+Bullet points
+
+• You overanalyze every message they send
+• You feel confused but still attached
+• Their words and actions never match
+• You keep giving chances and getting hurt
+• You feel like you are the problem even when something feels off
+
+Closing line
+You are not crazy. You are just missing the pattern.
+
+CTA
+Take the quiz and get clarity
+
+SECTION 3 THE QUIZ ENTRY POINT
+
+Goal: Push the main funnel
+
+Title
+Find out what is actually keeping you stuck
+
+Description
+This takes less than two minutes and will show you exactly what pattern you are dealing with and what to do next
+
+Button
+Start the quiz
+
+Optional trust line
+Thousands of people have already used this to understand their situation
+
+SECTION 4 RESULTS PREVIEW
+
+Goal: Build curiosity and perceived value
+
+Title
+What you will discover
+
+Cards or short sections
+
+Trauma bond pattern
+Why you feel addicted to someone who confuses you
+
+Self doubt loop
+Why you question yourself even when your gut is right
+
+Emotional inconsistency trap
+Why their hot and cold behavior keeps pulling you back in
+
+Closing line
+Once you see it, you cannot unsee it
+
+SECTION 5 YOUR AUTHORITY
+
+Goal: Position you as the guy
+
+Replace current About section with:
+
+Headline
+Hi, I am Avery
+
+Body
+I help people understand the behavior they cannot explain
+
+My content reaches hundreds of thousands of people every month because I break down manipulation, mixed signals, and toxic patterns in a way that actually makes sense
+
+This is not theory. This is pattern recognition.
+
+If something feels off in your situation, there is a reason. My job is to help you see it clearly so you can make better decisions
+
+SECTION 6 PRODUCTS ECOSYSTEM
+
+Rename from “What we are building” to:
+
+Title
+Tools to help you see clearly and move forward
+
+Cards:
+
+Converso
+Analyze your conversations and uncover hidden intent, red flags, and patterns in seconds
+Button: Try the app
+
+Mini course
+Understand manipulation, rebuild your clarity, and stop repeating the same patterns
+Button: Coming soon or Join waitlist
+
+Free resources
+Simple guides to help you break specific patterns and regain control
+Button: Explore resources
+
+SECTION 7 SOCIAL PROOF
+
+Add this section
+
+Title
+What people are realizing
+
+Include short testimonials or simulated quotes for now
+
+Examples
+
+“I thought I was overthinking everything. Turns out I was ignoring patterns.”
+
+“This explained exactly why I could not let go.”
+
+“I finally understand what he was doing.”
+
+SECTION 8 FINAL CTA
+
+Title
+Clarity changes everything
+
+Text
+You do not need more time. You need the right perspective
+
+Button
+Take the quiz
+
+NAVIGATION CHANGES
+
+Top right:
+
+Quiz
+Resources
+App
+
+Remove anything unnecessary
+
+FUNNEL INTEGRATION NOTES
+
+This is critical for your agent:
+
+• The quiz should feel like the main action everywhere
+• Every section should subtly lead back to the quiz
+• Do not overwhelm with multiple CTAs
+• App is secondary, not primary
+• Course is positioned as the solution after awareness
+
+COPY STYLE RULES
+
+• Direct
+• Slightly confrontational but not aggressive
+• Clear and simple
+• No corporate language
+• No fluff
+• Speak like your videos
+
+DESIGN NOTES
+
+• Keep current dark theme
+• Increase contrast on key CTAs
+• Use slightly larger text for emotional lines
+• Add subtle motion to buttons or cards
+• Keep everything minimal but intentional
+
+BIGGEST STRATEGIC SHIFT
+
+Right now your site says:
+
+“I am a creator who builds things”
+
+It needs to say:
+
+“I understand exactly what you are going through and I can explain it better than anyone else”

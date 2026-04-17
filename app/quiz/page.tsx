@@ -2,7 +2,22 @@
 
 import { useState } from "react";
 
+import caringWifeLottie from "@/assets/animations/caring-wife.json";
+import childhoodTraumaLottie from "@/assets/animations/girl-getting-childhood-trauma.json";
+import growingPlantLottie from "@/assets/animations/growing-plant.json";
+import loadingLottie from "@/assets/animations/loading.json";
+import warningShieldLottie from "@/assets/animations/warning-shield.json";
+import { LottieAnimation } from "@/components/LottieAnimation";
+
 type ResultType = "A" | "B" | "C" | "D" | "E";
+
+const RESULT_LOTTIE: Record<ResultType, object> = {
+  A: loadingLottie,
+  B: childhoodTraumaLottie,
+  C: warningShieldLottie,
+  D: caringWifeLottie,
+  E: growingPlantLottie,
+};
 
 interface Answer {
   label: string;
@@ -245,7 +260,8 @@ export default function QuizPage() {
     }, 250);
   }
 
-  const result = step === "result" ? RESULTS[getResult(scores)] : null;
+  const resultType = step === "result" ? getResult(scores) : null;
+  const result = resultType ? RESULTS[resultType] : null;
   const progress = step === "quiz" ? (current / QUESTIONS.length) * 100 : 0;
   const canGoBack = step === "result" || step === "quiz";
   const animClass = direction === "forward" ? "quiz-enter-forward" : "quiz-enter-back";
@@ -283,7 +299,7 @@ export default function QuizPage() {
           <div key="intro" className={`flex flex-col gap-10 ${animClass}`}>
             <div className="flex flex-col gap-2">
               <p className="text-xs font-semibold tracking-widest uppercase text-white/40">
-                Relationship Pattern Quiz
+                Clarity Quiz
               </p>
               <h1 className="text-4xl sm:text-5xl font-bold tracking-tight leading-tight">
                 What pattern is<br />keeping you stuck?
@@ -365,30 +381,46 @@ export default function QuizPage() {
         )}
 
         {/* Result */}
-        {step === "result" && result && (
+        {step === "result" && result && resultType && (
           <div key="result" className={`flex flex-col gap-10 ${animClass}`}>
-            <div className="flex flex-col gap-2">
-              <p className="text-xs font-semibold tracking-widest uppercase text-white/40" style={{ fontFamily: SYSTEM_FONT }}>
-                Your result
-              </p>
-              <p className="text-white/50 text-lg" style={{ fontFamily: SYSTEM_FONT }}>
-                You may be experiencing:
-              </p>
-              <h1 className="text-4xl sm:text-5xl font-bold tracking-tight leading-tight">
-                {result.name}
-              </h1>
+            <div className="flex w-full flex-col items-center gap-6 text-center sm:gap-8">
+              <div className="flex flex-col gap-2">
+                <p className="text-white/50 text-lg" style={{ fontFamily: SYSTEM_FONT }}>
+                  You may be experiencing:
+                </p>
+                <h1 className="text-4xl sm:text-5xl font-bold tracking-tight leading-tight">
+                  {result.name}
+                </h1>
+              </div>
+
+              {resultType && (
+                <div
+                  className="-mt-1 flex min-h-60 w-full justify-center sm:-mt-2 sm:min-h-72"
+                  aria-hidden
+                >
+                  <LottieAnimation
+                    key={resultType}
+                    animationData={RESULT_LOTTIE[resultType]}
+                    loop
+                    className="h-60 w-60 shrink-0 opacity-90 sm:h-72 sm:w-72 [&_svg]:size-full"
+                  />
+                </div>
+              )}
             </div>
 
-            <div className="border-l-2 pl-6" style={{ borderColor: "#E8FF8D" }}>
-              <p className="text-white/70 text-lg leading-relaxed" style={{ fontFamily: SYSTEM_FONT }}>
+            <div
+              className="mx-auto w-full max-w-lg border-l-2 pl-6"
+              style={{ borderColor: "#E8FF8D" }}
+            >
+              <p className="text-lg leading-relaxed text-white/70" style={{ fontFamily: SYSTEM_FONT }}>
                 {result.description}
               </p>
             </div>
 
-            <div className="flex flex-col gap-4">
+            <div className="flex flex-col items-center gap-4">
               <a
                 href={result.contentUrl}
-                className="self-start px-8 py-3 font-semibold rounded-full transition-colors"
+                className="px-8 py-3 font-semibold rounded-full transition-colors"
                 style={{
                   backgroundColor: "#E8FF8D",
                   color: "#1A1A2E",
@@ -399,14 +431,17 @@ export default function QuizPage() {
               </a>
               <button
                 onClick={retake}
-                className="self-start px-8 py-3 border border-white/20 text-white/60 hover:text-white hover:border-white/50 rounded-full transition-colors text-sm"
+                className="rounded-full border border-white/20 px-8 py-3 text-sm text-white/60 transition-colors hover:border-white/50 hover:text-white"
                 style={{ fontFamily: SYSTEM_FONT }}
               >
                 Retake Quiz
               </button>
             </div>
 
-            <p className="text-xs text-white/60 leading-relaxed" style={{ fontFamily: SYSTEM_FONT }}>
+            <p
+              className="mx-auto max-w-lg text-center text-xs leading-relaxed text-white/60"
+              style={{ fontFamily: SYSTEM_FONT }}
+            >
               This quiz is for educational purposes only and is not a substitute for professional advice, therapy, or diagnosis.
             </p>
           </div>

@@ -1,6 +1,6 @@
 import Image from "next/image";
 
-function MiniCourseIcon({ className }: { className?: string }) {
+function CourseIcon({ className }: { className?: string }) {
   return (
     <svg
       className={className}
@@ -35,15 +35,34 @@ function MiniCourseIcon({ className }: { className?: string }) {
   );
 }
 
+function ResourceIcon() {
+  return (
+    <svg
+      width={28}
+      height={28}
+      viewBox="0 0 24 24"
+      fill="none"
+      xmlns="http://www.w3.org/2000/svg"
+      aria-hidden
+    >
+      <circle cx="12" cy="12" r="10" stroke="currentColor" strokeWidth="1.5" />
+      <path
+        d="M12 8v4l3 3"
+        stroke="currentColor"
+        strokeWidth="1.5"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+      />
+    </svg>
+  );
+}
+
 export default function Products() {
   return (
-    <section id="products" className="py-24 px-6 bg-black">
+    <section id="resources" className="py-24 px-6 bg-black">
       <div className="max-w-5xl mx-auto">
-        <p className="text-xs font-semibold tracking-widest text-white/50 uppercase mb-4">
-          Products
-        </p>
-        <h2 className="text-4xl font-semibold text-white mb-12">
-          What we&apos;re building
+        <h2 className="font-display text-4xl sm:text-5xl font-semibold text-white mb-12 text-center">
+          Others have loved
         </h2>
         <div className="grid sm:grid-cols-2 xl:grid-cols-3 gap-6">
           <div className="bg-gradient-to-br from-[#E8E0F0] to-[#D4E5F7] rounded-[24px] p-8 flex flex-col">
@@ -56,51 +75,52 @@ export default function Products() {
                 className="w-full h-full object-cover"
               />
             </div>
-            <h3 className="text-xl font-semibold text-[#1A1A1A] mb-3">
-              Converso
-            </h3>
+            <h3 className="text-xl font-semibold text-[#1A1A1A] mb-3">Converso</h3>
             <p className="text-[#1A1A1A]/70 leading-relaxed text-sm flex-1">
-              Converso analyzes your conversations to reveal intent, spot red flags,
-              and help you respond with confidence.
+              Analyze your conversations and uncover hidden intent, red flags, and patterns
+              in seconds.
             </p>
             <a
-              href="https://apps.apple.com"
+              href="https://tryconverso.com/download"
               target="_blank"
               rel="noopener noreferrer"
-              className="mt-6 text-sm font-medium text-[#1A1A1A]/65 hover:text-[#1A1A1A] underline underline-offset-4 transition-colors self-start"
+              className="mt-6 px-5 py-2.5 bg-[#1A1A1A] text-white text-sm font-semibold rounded-full hover:bg-[#1A1A1A]/80 transition-colors self-start"
             >
-              Get it on the App Store
+              Try the app
             </a>
           </div>
-          <div className="bg-gradient-to-br from-[#E8E0F0] to-[#D4E5F7] rounded-[24px] p-8 flex flex-col relative overflow-hidden">
-            <p className="text-[10px] font-semibold tracking-widest text-[#1A1A1A]/45 uppercase mb-3">
-              Mini course
-            </p>
+
+          <div className="bg-gradient-to-br from-[#E8E0F0] to-[#D4E5F7] rounded-[24px] p-8 flex flex-col">
             <div className="w-16 h-16 rounded-2xl bg-[#1A1A1A]/10 flex items-center justify-center mb-6 text-[#1A1A1A]">
-              <MiniCourseIcon />
+              <CourseIcon />
             </div>
-            <h3 className="text-xl font-semibold text-[#1A1A1A] mb-3">
-              Healing from Abuse
-            </h3>
+            <h3 className="text-xl font-semibold text-[#1A1A1A] mb-3">Mini course</h3>
             <p className="text-[#1A1A1A]/70 leading-relaxed text-sm flex-1">
-              Short, structured lessons on boundaries, safety, and steady recovery, built
-              to be clear and respectful of how heavy this work can feel.
+              Understand manipulation, rebuild your clarity, and stop repeating the same
+              patterns.
             </p>
+            <button
+              disabled
+              className="mt-6 px-5 py-2.5 bg-[#1A1A1A]/20 text-[#1A1A1A]/50 text-sm font-semibold rounded-full cursor-not-allowed self-start"
+            >
+              Join waitlist
+            </button>
           </div>
-          <div className="rounded-[24px] p-8 flex flex-col border border-dashed border-[#1A1A1A]/20 bg-gradient-to-br from-[#E8E0F0]/85 to-[#D4E5F7]/85 backdrop-blur-sm sm:col-span-2 xl:col-span-1">
-            <p className="text-[10px] font-semibold tracking-widest text-[#1A1A1A]/45 uppercase mb-3">
-              Mini course
-            </p>
-            <div className="w-16 h-16 rounded-2xl bg-[#1A1A1A]/10 flex items-center justify-center text-[#1A1A1A]/50 mb-6">
-              <MiniCourseIcon className="opacity-50" />
+
+          <div className="bg-gradient-to-br from-[#E8E0F0]/85 to-[#D4E5F7]/85 rounded-[24px] p-8 flex flex-col border border-dashed border-[#1A1A1A]/20 sm:col-span-2 xl:col-span-1">
+            <div className="w-16 h-16 rounded-2xl bg-[#1A1A1A]/10 flex items-center justify-center mb-6 text-[#1A1A1A]/50">
+              <ResourceIcon />
             </div>
-            <h3 className="text-xl font-semibold text-[#1A1A1A]/80 mb-3">
-              Coming soon
-            </h3>
+            <h3 className="text-xl font-semibold text-[#1A1A1A]/80 mb-3">Free resources</h3>
             <p className="text-[#1A1A1A]/60 leading-relaxed text-sm flex-1">
-              Another focused track is in the works, same format: compact modules you can
-              take at your own pace.
+              Simple guides to help you break specific patterns and regain control.
             </p>
+            <button
+              disabled
+              className="mt-6 px-5 py-2.5 bg-[#1A1A1A]/15 text-[#1A1A1A]/40 text-sm font-semibold rounded-full cursor-not-allowed self-start"
+            >
+              Coming soon
+            </button>
           </div>
         </div>
       </div>
