@@ -1,24 +1,34 @@
 @import "tailwindcss";
+@import url('https://api.fontshare.com/v2/css?f[]=chillax@600,500,400&display=swap');
 
 :root {
-  --background: #ffffff;
-  --foreground: #0a0a0a;
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+  --background: #000000;
+  --foreground: #ffffff;
 }
 
 html {
   scroll-behavior: smooth;
 }
 
+@keyframes quizEnterForward {
+  from { opacity: 0; transform: translateX(24px); }
+  to   { opacity: 1; transform: translateX(0); }
+}
+@keyframes quizEnterBack {
+  from { opacity: 0; transform: translateX(-24px); }
+  to   { opacity: 1; transform: translateX(0); }
+}
+.quiz-enter-forward { animation: quizEnterForward 0.28s cubic-bezier(0.25, 0.46, 0.45, 0.94) forwards; }
+.quiz-enter-back    { animation: quizEnterBack    0.28s cubic-bezier(0.25, 0.46, 0.45, 0.94) forwards; }
+
 body {
   background: var(--background);
   color: var(--foreground);
   font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
   -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, h5, h6,
+.font-display {
+  font-family: 'Chillax', -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
 }
